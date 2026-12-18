@@ -1,6 +1,11 @@
 # go-webserver
 
-A multithreaded static HTTP/1.1 web server written in Go, using only the Go standard library. It is a Go port of the multithreaded static web server architecture, built to explore sockets, request parsing, concurrency, path safety, and resource lifecycle management.
+A multithreaded static HTTP/1.1 web server written in Go, using only the Go standard library. It is a Go implementation of the multithreaded static web server architecture, built to explore sockets, request parsing, concurrency, path safety, and resource lifecycle management.
+
+This project is the Go counterpart of the multithreaded static web server family, alongside:
+
+- [java-multithreaded-webserver](https://github.com/alfonsof/java-multithreaded-webserver) — Java implementation
+- [python-multithreaded-webserver](https://github.com/alfonsof/python-multithreaded-webserver) — Python implementation
 
 ## Features
 
